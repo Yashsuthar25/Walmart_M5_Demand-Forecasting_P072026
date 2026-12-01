@@ -1,0 +1,57 @@
+# 01 — Ask Phase
+## Walmart Retail Demand Intelligence & Forecasting
+
+### 1. Understanding the Problem
+
+Retail sales are not always consistent. Demand can change because of seasonal trends, holidays, special events, pricing and other factors.
+
+For a retailer like Walmart, understanding these changes is important. If demand is estimated incorrectly, it can lead to excess inventory, stock shortages, lost sales and poor planning.
+
+Through this project, I want to understand Walmart's historical sales, identify patterns and fluctuations in demand, explore a few factors that may influence sales, and build a short-term demand forecast.
+
+The main idea is to understand how data analytics can support better retail demand planning.
+
+### 2. Who Can Benefit From This Analysis?
+
+- **Supply Chain Planning Team:** Understand demand patterns and prepare for future requirements.
+- **Inventory Management Team:** Identify products and stores where demand changes frequently.
+- **Finance Team:** Understand how sales fluctuations can affect revenue and working capital.
+- **Store Operations Team:** Understand store-level sales trends and plan operations accordingly.
+
+### 3. Questions I Want to Explore
+
+1. How do sales vary across different stores and product categories?
+2. What are the overall sales trends and recurring demand patterns?
+3. Which products and stores experience the highest demand fluctuations?
+4. How do holidays and special events influence sales?
+5. Is there an observable relationship between selling prices and sales quantities?
+6. Can I forecast demand for the next 28 days with reasonable accuracy?
+7. What recommendations can I provide to support better retail demand planning?
+
+### 4. Project Scope
+
+I will focus on:
+- Understanding historical sales data.
+- Comparing sales across products, categories and stores.
+- Identifying demand patterns, seasonality and fluctuations.
+- Exploring the relationship between sales, prices and special events.
+- Building and evaluating a 28-day demand forecast.
+- Providing practical recommendations based on the findings.
+
+### 5. What Is Outside the Scope?
+
+The dataset does not provide actual inventory levels, stockout records, supplier lead times or procurement information.
+
+Because of this, I will not be working on actual inventory optimisation, supplier management or procurement planning. I will keep my recommendations limited to what the available data can reasonably support.
+
+### 6. Expected Outcome
+
+By the end of this project, I aim to have a better understanding of Walmart's sales and demand patterns, identify areas that need closer attention, and develop a short-term demand forecast.
+
+More importantly, I want to understand how the analysis connects with real-world retail and supply chain decisions.
+
+---
+
+**Project Methodology:** Ask → Prepare → Process → Analyze → Share
+
+**Current Status:** Ask Phase Completed
